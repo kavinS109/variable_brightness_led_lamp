@@ -11,8 +11,5 @@ mechanical enclosure, and final assembly.
 
 ## System Architecture
 
-![System Architecture](docs/system_architecture.png)
+![System Architecture](docs/images/system_architecture.png)
 
-## 3D CAD Model
-
-[View the lamp in 3D](hardware/cad/lamp_v1.stl)
