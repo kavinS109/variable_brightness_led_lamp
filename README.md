@@ -13,22 +13,20 @@ mechanical enclosure, and final assembly.
 
 ![System Architecture](docs/images/system_architecture.png)
 
-## Electrical Testing
+## V1 Electrical Testing
 
 Compare theoretical and measured values at full brightness (100% PWM duty cycle).
 
-| Quantity | Symbol | Theoretical / reference | Measured | Percent error |
-| --- | --- | --- | --- | --- |
-| Total collector current | I<sub>C</sub> | 100 mA design target | TBD | TBD |
-| Base current | I<sub>B</sub> | ≈10 mA target at a forced beta of 10 | TBD | TBD |
-| Collector–emitter voltage | V<sub>CE</sub> | 0.20 V assumed in the blue LED calculation | TBD | TBD |
-| Datasheet collector–emitter saturation voltage | V<sub>CE(sat)</sub> | 0.20 V max at I<sub>C</sub> = 10 mA and I<sub>B</sub> = 1 mA<br>0.30 V max at I<sub>C</sub> = 50 mA and I<sub>B</sub> = 5 mA | — | N/A |
-| Blue LED forward voltage | V<sub>F,blue</sub> | 3.2 V typical at 20 mA | TBD | TBD |
-| White LED forward voltage | V<sub>F,white</sub> | 3.3 V typical at 20 mA | TBD | TBD |
-| Blue LED series resistance | R<sub>LED,blue</sub> | 91 Ω nominal | TBD | TBD |
-| White LED series resistance | R<sub>LED,white</sub> | 91 Ω nominal | TBD | TBD |
-| Blue LED branch current | I<sub>LED,blue</sub> | 19.78 mA calculated | TBD | TBD |
-| White LED branch current | I<sub>LED,white</sub> | 18.68 mA calculated | TBD | TBD |
+| Quantity | Symbol | Theoretical / reference | Measured | Percent error | Comments |
+| --- | --- | --- | --- | --- | --- |
+| Total collector current | I<sub>C</sub> | 100 mA design target | — | — | |
+| Base current | I<sub>B</sub> | ≈10 mA target at a forced beta of 10 | — | — | |
+| Collector–emitter voltage | V<sub>CE</sub> | 0.20 V assumed in the blue LED calculation | — | — | |
+| Datasheet collector–emitter saturation voltage | V<sub>CE(sat)</sub> | 0.20 V max at I<sub>C</sub> = 10 mA and I<sub>B</sub> = 1 mA<br>0.30 V max at I<sub>C</sub> = 50 mA and I<sub>B</sub> = 5 mA | — | N/A | |
+| Blue LED forward voltage | V<sub>F,blue</sub> | 3.2 V typical at 20 mA | — | — | |
+| White LED forward voltage | V<sub>F,white</sub> | 3.3 V typical at 20 mA | — | — | |
+| Blue LED branch current | I<sub>LED,blue</sub> | 19.78 mA calculated | — | — | |
+| White LED branch current | I<sub>LED,white</sub> | 18.68 mA calculated | — | — | |
 
 Record the branch current alongside each measured forward voltage. For percent
 error against the datasheet's typical forward voltages, use measurements taken
